@@ -17,3 +17,19 @@
 * I tried to learn to play guitar years ago, but gave up because I had trouble with it and convinced myself that it was too difficult
 * I was initially very intimidated by javascript, but after going through some tutorials a second and even third time, things started to click and make a little more sense
 * Nothing builds confidence more than beginning to understand a concept that seemed too difficult at first
+
+
+<hr>
+
+# Essay Outline
+
+
+## Intro
+
+## Paragraph 1
+
+## Paragraph 2
+
+## Paragraph 3
+
+## Conclusion
