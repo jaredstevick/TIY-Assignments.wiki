@@ -24,12 +24,21 @@
 # Essay Outline
 
 
-## Intro
+## Introduction  
+* Introduce growth and fixed mindsets 
 
-## Paragraph 1
+* ##  **Paragraph 1**
+* Examples of fixed mindset
+* Consequences of this kind of thinking
 
-## Paragraph 2
+* ## **Paragraph 2**
+* Examples of growth mindset
+* Consequences/advantages of this kind of thinking
 
-## Paragraph 3
-
+* ## **Paragraph 3**
+* Compare and contrast mindsets
+* Personal examples
+* Future potential with better understanding of mindsets
+     
 ## Conclusion
+* Reinforce conclusions drawn from comparisons
