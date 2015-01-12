@@ -1,4 +1,4 @@
-# Growth vs Fixed Mindset
+****# Growth vs Fixed Mindset
 
 ## Growth Mindset:
 * Intelligence and abilities can be developed through practice and hard work
@@ -48,8 +48,21 @@
 ###Current WIP
 https://github.com/TheIronYard--Orlando/FEE--2015--SPRING/issues/34
 
+**## Garrett - Feedback**
+
+>_Great info about the theory behind both mindsets but i would break up the more academic info on the mindset so as to help with flow. i would try to find a great hook sentence for the beginining of the intro. mention the mindset theory only breifly and leave most of the detail for its own paragraph._
+
+
+>_Try to find three maybe four personal aspects of you life now and in the past that demonstrate how you were in a fixed mindset/ how you were in la growth mindet? how have your past experiences help shape what you know about the world around you? how have your experiences contributed to your decision to begin a software engineer career?_
+
+
+>_The best thing you can do for yourself so as to take the utmost advantage of this portion of the assignment, is to honestly analyze yourself and examine what makes you tick. Learning and adapting requires the growth mindset in order for one to survive - no different from Darwinian Survival-of-the-Fittest. Do you remember times in the past when you felt so overwhelmed because of a huge project whose deadline is soon approaching? To allow oneself to be overtaken psycho-schematically by the fear of anticipation is fruitless but the habit of the fixed mindset will not cease until one consciously makes the effort, constantly, until the old habit is broken and the new habit, growth mindset, with its own set of tools to access and reference to avoid the old negative patter...firm and absolute Self-Awareness is the most important ingredient when striving toward a complete shift in mentality and perception._
+
+
 
 #ROUGH DRAFT
+
+__
 
 Carol S. Dweck, Ph.D., Professor of psychology at Stanford University and a leading scholar in the psychology of motivation and success, has spent decades documenting the fundamental components of achievement.  In her research, Dweck has discovered that success is likely the result of a specific mindset, or an individual’s established set of attitudes and beliefs pertaining to the origins of ability.  Dweck has identified two distinct paradigms: the fixed and growth mindsets.  These mindsets, which we develop at a very early age, determine much of our behavior, shape our experiences with success and failure in our professional and personal lives, and even our potential for happiness.
 An individual with a  fixed mindset believes that their personality, creative ability, and capacity for intelligence are set from birth and cannot be altered.  Fixed mindsets view success as the affirmation of innate abilities.  Individuals who possess this mindset strive for success and avoid failure at all costs in order to maintain the appearance of being intelligent or skilled.  This way of thinking leads to underachievement, apathy, and a diminished capacity for personal and professional growth.  Conversely, an individual with a growth mindset thrives on challenge and views setbacks not as the consequences of a lack of intelligence, but as possible avenues for development and the expansion of our existing skillsets.  These two mindsets, which are manifested at an early age, shape a great deal of our behaviors, our relationships with success and failure in both professional and personal contexts, and by extrapolation, our potential for happiness.
